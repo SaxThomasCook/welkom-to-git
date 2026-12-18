@@ -3,7 +3,7 @@ pipeline {
 	stages {
 		stage ('Checkout') {
 			steps {
-				echo "test"
+				echo "testing github checkout repository "
 				checkout scm	
 			}
 		}
